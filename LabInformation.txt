@@ -1,0 +1,9 @@
+SE-312L Software Construction and Development
+
+Lab Number: 07
+
+Topics:
+1. GitHub Integration
+2. Version Control
+3. Multithreading
+4. Inter-thread Communication
